@@ -1,0 +1,1 @@
+Glowyx UI is free and MIT-licensed · [⭐ Star on GitHub](https://github.com/chrisholloway5/glowyx-ui) · Edit these pages in the [`wiki/`](https://github.com/chrisholloway5/glowyx-ui/tree/main/wiki) folder
